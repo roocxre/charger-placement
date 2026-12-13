@@ -121,3 +121,8 @@ This work builds on:
 > Leonie von Wahl, Nicolas Tempelmeier, Ashutosh Sao, and Elena Demidova. 2022. Reinforcement Learning-based Placement of Charging
 > Stations in Urban Road Networks. In *Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD '22)*.
 > https://doi.org/10.1145/3534678.3539154
+
+## Licence
+
+MIT (see [LICENSE](LICENSE)). The released PCRL code in `reference/pcrl_upstream/` keeps its own MIT licence. The data are not part of
+this repository; `pipeline.download` fetches them from their sources under those sources' terms (see Data).
