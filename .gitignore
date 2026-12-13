@@ -1,0 +1,23 @@
+# personal notes, write-ups and papers (not part of the code)
+personal/
+
+# environments and tool caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.quarto/
+.DS_Store
+
+# downloaded and generated data (python -m pipeline.download; python run_all.py)
+data/raw/
+data/processed/
+cache/
+*.npy
+
+# results and reports (python run_all.py)
+results/
+
+# generated figures; the folder and its README stay
+figures/*
+!figures/README.md

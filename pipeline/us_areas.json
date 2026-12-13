@@ -1,0 +1,138 @@
+{
+ "chicago_dense": {
+  "country": "US",
+  "city": "chicago",
+  "districts": [
+   27,
+   28,
+   31,
+   33,
+   35
+  ],
+  "names": [
+   "EAST GARFIELD PARK",
+   "NEAR WEST SIDE",
+   "LOWER WEST SIDE",
+   "NEAR SOUTH SIDE",
+   "DOUGLAS"
+  ]
+ },
+ "chicago_middle": {
+  "country": "US",
+  "city": "chicago",
+  "districts": [
+   13,
+   14,
+   16,
+   20,
+   23
+  ],
+  "names": [
+   "NORTH PARK",
+   "ALBANY PARK",
+   "IRVING PARK",
+   "HERMOSA",
+   "HUMBOLDT PARK"
+  ]
+ },
+ "chicago_low": {
+  "country": "US",
+  "city": "chicago",
+  "districts": [
+   56,
+   64,
+   65,
+   66,
+   67
+  ],
+  "names": [
+   "GARFIELD RIDGE",
+   "CLEARING",
+   "WEST LAWN",
+   "CHICAGO LAWN",
+   "WEST ENGLEWOOD"
+  ]
+ },
+ "newyork_dense": {
+  "country": "US",
+  "city": "newyork",
+  "districts": [
+   "MN0102",
+   "MN0201",
+   "MN0203",
+   "MN0302",
+   "MN0401",
+   "MN0402",
+   "MN0701",
+   "MN0702",
+   "MN0703",
+   "MN0901",
+   "MN0902",
+   "MN0903",
+   "MN1002",
+   "MN1102",
+   "MN1201"
+  ],
+  "names": [
+   "Manhattan: Tribeca-Civic Center",
+   "Manhattan: SoHo-Little Italy-Hudson Square",
+   "Manhattan: West Village",
+   "Manhattan: Lower East Side",
+   "Manhattan: Chelsea-Hudson Yards",
+   "Manhattan: Hell's Kitchen",
+   "Manhattan: Upper West Side-Lincoln Square",
+   "Manhattan: Upper West Side (Central)",
+   "Manhattan: Upper West Side-Manhattan Valley",
+   "Manhattan: Morningside Heights",
+   "Manhattan: Manhattanville-West Harlem",
+   "Manhattan: Hamilton Heights-Sugar Hill",
+   "Manhattan: Harlem (North)",
+   "Manhattan: East Harlem (North)",
+   "Manhattan: Washington Heights (South)"
+  ]
+ },
+ "newyork_middle": {
+  "country": "US",
+  "city": "newyork",
+  "districts": [
+   "QN0101",
+   "QN0104",
+   "QN0202",
+   "QN0203",
+   "QN0301",
+   "QN0303",
+   "QN0402"
+  ],
+  "names": [
+   "Queens: Astoria (North)-Ditmars-Steinway",
+   "Queens: Astoria (East)-Woodside (North)",
+   "Queens: Sunnyside",
+   "Queens: Woodside",
+   "Queens: Jackson Heights",
+   "Queens: North Corona",
+   "Queens: Corona"
+  ]
+ },
+ "newyork_low": {
+  "country": "US",
+  "city": "newyork",
+  "districts": [
+   "QN0701",
+   "QN0702",
+   "QN0704",
+   "QN0705",
+   "QN0706",
+   "QN0802",
+   "QN0804"
+  ],
+  "names": [
+   "Queens: College Point",
+   "Queens: Whitestone-Beechhurst",
+   "Queens: Murray Hill-Broadway Flushing",
+   "Queens: East Flushing",
+   "Queens: Queensboro Hill",
+   "Queens: Pomonok-Electchester-Hillcrest",
+   "Queens: Jamaica Estates-Holliswood"
+  ]
+ }
+}

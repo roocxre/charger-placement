@@ -1,0 +1,19 @@
+# Python 3.11 (3.12 changed float sum(), which breaks step-for-step equality with the released code).
+# Versions used for the study in comments.
+numpy                    # 2.4.6
+scipy                    # 1.17.1
+pandas                   # 3.1.2
+torch                    # 2.15.0
+stable-baselines3>=2.9   # 2.9.2
+gymnasium>=1.0           # 1.4.0
+osmnx<2                  # 1.9.3
+geopandas                # 1.2.0
+shapely                  # 2.2.0
+pyproj                   # 3.7.2
+osmium                   # 4.3.2
+matplotlib               # 3.11.2
+pyarrow                  # 26.0.1
+openpyxl                 # 3.1.5
+tabulate                 # 0.10.0
+pymupdf                  # 2.2
+pytest                   # 9.2.0
